@@ -4,10 +4,14 @@
 
 ## 下载安装
 
-前往 [最新正式版](https://github.com/whiskyisme/VoltTrace/releases/latest)，展开 Assets，选择 `VoltTrace-版本号.apk`。支持 Android 8.0 及以上。不要下载 GitHub 自动生成的 Source code 压缩包，其中只有本页说明。
+**[Gitee 国内下载 1.3.0](https://gitee.com/imwhisky/VoltTrace/releases/download/v1.3.0/VoltTrace-1.3.0.apk)**　·　**[GitHub 下载 1.3.0](https://github.com/whiskyisme/VoltTrace/releases/download/v1.3.0/VoltTrace-1.3.0.apk)**
+
+[国内发行版列表](https://gitee.com/imwhisky/VoltTrace/releases)　·　[GitHub 最新正式版](https://github.com/whiskyisme/VoltTrace/releases/latest)
+
+支持 Android 8.0 及以上。安装时请选择 `.apk` 文件，平台自动生成的 ZIP 和 TAR.GZ 仅含发布资料。
 
 - 已安装旧版的用户，请先结束并保存骑行，直接覆盖安装，保留原有记录。
-- 从 1.3.0 起，可在右上角设置里打开“应用更新”，检查正式版并按提示完成安装。自动检查可以关闭，安装由用户确认。
+- 从 1.3.0 起，可在右上角设置里打开“应用更新”，检查正式版并按提示完成安装。默认使用 GitHub，连接失败后自动尝试 Gitee。可手动改为仅使用 Gitee 国内通道。自动检查可以关闭，安装由用户确认。
 - 安装前请确认来源。安装包的 SHA-256 见每个版本的发布说明。如果系统提示签名冲突，请保留旧应用和数据，先检查来源。
 - 应用更新仅涉及伏迹骑行 APK，不更新保护板固件。骑行记录保存在本机。首次使用请停车核对读数，行驶中请勿操作手机。
 
