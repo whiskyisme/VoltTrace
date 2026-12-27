@@ -1,0 +1,8 @@
+{
+  "packageName": "cn.volttrace.ride",
+  "version": "1.3.0",
+  "versionCode": 130,
+  "size": 352678,
+  "sha256": "6b11a9b63671c0be2abcaa46db6c4e9aaf8631a29606f5dff1f9515241e1ba6e",
+  "notes": "新增应用内更新，支持 GitHub、Gitee 国内下载及自动切换。\n下载后检查文件完整性和应用签名，也可从手机选择 APK。\n骑行记录期间暂停更新，保留四种保护板支持和本地历史。"
+}
